@@ -1,0 +1,11 @@
+{
+  "name": "solana-coingecko-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Autonomous Solana Alpha & Risk Intelligence Agent + MCP Server powered by CoinGecko Onchain API & Solana Mainnet RPC",
+  "scripts": {
+    "mcp": "node mcp_server.mjs",
+    "agent": "node agent_cli.mjs",
+    "test": "node test.mjs"
+  }
+}

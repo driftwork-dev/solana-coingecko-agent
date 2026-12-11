@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solana CoinGecko Alpha &amp; Risk AI Agent (MCP + Autonomous Console)</title>
+  <style>
+    :root { --bg:#090d14; --panel:#121824; --panel2:#192234; --border:#26334d; --text:#e8eef8; --muted:#8c9cb5; --accent:#38bdf8; --green:#22c55e; --red:#ef4444; --purple:#8b5cf6; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,system-ui,sans-serif; background:radial-gradient(circle at top right,#162542,var(--bg) 55%); color:var(--text); }
+    .wrap { max-width:1060px; margin:0 auto; padding:22px 16px 60px; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:20px; }
+    h1 { margin:0; font-size:21px; }
+    .sub { color:var(--muted); font-size:13px; margin-top:3px; }
+    .btn { background:var(--panel2); color:var(--text); border:1px solid var(--border); padding:9px 14px; border-radius:10px; font-size:13px; font-weight:600; cursor:pointer; text-decoration:none; }
+    .btn.primary { background:linear-gradient(135deg,#0284c7,#7c3aed); border:none; color:#fff; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:16px; }
+    .row { display:flex; gap:10px; flex-wrap:wrap; }
+    input[type="text"] { flex:1; min-width:260px; background:var(--bg); border:1px solid var(--border); color:var(--text); border-radius:10px; padding:12px 14px; font-size:14px; }
+    .presets { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+    .pill { background:var(--panel2); border:1px solid var(--border); color:var(--muted); padding:6px 11px; border-radius:999px; font-size:12px; cursor:pointer; }
+    .pill:hover { color:var(--text); border-color:var(--accent); }
+    .grid { display:grid; grid-template-columns:1fr 1.35fr; gap:16px; }
+    @media(max-width:850px){ .grid{ grid-template-columns:1fr; } }
+    .step { background:var(--panel2); border-left:3px solid var(--accent); padding:9px 12px; border-radius:8px; margin-bottom:8px; font-size:13px; }
+    .step.done { border-left-color:var(--green); }
+    table { width:100%; border-collapse:collapse; font-size:13px; margin-top:8px; }
+    th, td { text-align:left; padding:8px; border-bottom:1px solid var(--border); }
+    th { color:var(--muted); font-size:11px; text-transform:uppercase; }
+    .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .muted { color:var(--muted); }
+    .badge { padding:3px 8px; border-radius:999px; font-size:11px; font-weight:700; }
+    .safe { background:rgba(34,197,94,0.16); color:var(--green); }
+    .risk { background:rgba(239,68,68,0.16); color:var(--red); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>🤖 Solana CoinGecko Alpha &amp; Risk AI Agent</h1>
+        <div class="sub">Autonomous multi-step tool planner + MCP server chaining CoinGecko Onchain API &amp; Solana Mainnet RPC</div>
+      </div>
+      <div class="row">
+        <a class="btn" href="https://github.com/driftwork-dev/solana-coingecko-agent" target="_blank">GitHub + MCP Server</a>
+        <a class="btn primary" href="https://t.me/DriftGuardRadarBot" target="_blank">Telegram Bot</a>
+      </div>
+    </header>
+
+    <div class="card">
+      <div class="row">
+        <input id="goalInp" type="text" value="Discover trending Solana pools >= $25k liquidity and audit mint safety on-chain" />
+        <button class="btn primary" id="runBtn">Run Agent Mission</button>
+      </div>
+      <div class="presets">
+        <span class="pill" data-goal="Discover trending Solana pools >= $25k liquidity and audit mint safety on-chain">🔥 Find Safe Trending Alpha</span>
+        <span class="pill" data-goal="Analyze LP yield APR and safety for JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">📐 Find Best JUP LP Pools</span>
+        <span class="pill" data-goal="Scan safety and liquidity depth for DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">🛡️ Audit BONK Mint &amp; Holders</span>
+        <span class="pill" data-goal="Audit wallet SPL holdings and risks for 5Q544fKrFoe6tsEbD7S8EmxGTJYAKtTVhAW5Q5pge4j1">👛 Audit Solana Wallet</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3 style="margin:0 0 8px">🧠 Agent Execution Trace (MCP Tools)</h3>
+        <div id="traceBox" class="muted" style="font-size:13px">Running initial autonomous mission...</div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 8px">📊 Verified Output &amp; Decision Brief</h3>
+        <div id="summaryBox" style="padding:12px;background:var(--panel2);border-radius:10px;font-size:13px;margin-bottom:12px">Initializing...</div>
+        <div id="resultBox"></div>
+      </div>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
