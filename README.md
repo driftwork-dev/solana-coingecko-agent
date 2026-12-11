@@ -23,3 +23,7 @@ npm test
 node agent_cli.mjs "Find safe trending Solana pools"
 node mcp_server.mjs
 ```
+
+## Screenshots
+![Autonomous Alpha Discovery](docs/screenshot-trending.png)
+![LP Yield Analysis](docs/screenshot-jup-lp.png)
