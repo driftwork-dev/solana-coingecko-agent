@@ -1,4 +1,6 @@
 # Solana CoinGecko Alpha & Risk Intelligence Agent + MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-driftwork-dev-solana-coingecko-agent-c2550424/badge.svg)](https://www.tensorblock.co/mcp/servers/github-driftwork-dev-solana-coingecko-agent-c2550424)
+
 
 **Live Autonomous Agent Console:** https://driftwork-dev.github.io/solana-coingecko-agent/  
 **Companion Telegram Bot:** [@DriftGuardRadarBot](https://t.me/DriftGuardRadarBot)
